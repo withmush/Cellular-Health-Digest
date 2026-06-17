@@ -23,9 +23,10 @@ function BodyText({ children, className = "" }: { children: React.ReactNode; cla
   );
 }
 
-function Heading2({ children }: { children: React.ReactNode }) {
+function Heading2({ children, id }: { children: React.ReactNode; id?: string }) {
   return (
     <h2
+      id={id}
       className="font-playfair text-2xl md:text-3xl font-bold text-gray-900 tracking-tight mb-5"
       style={{ fontFamily: "var(--font-playfair)" }}
     >
