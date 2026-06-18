@@ -392,13 +392,16 @@ export default function AdvertorialPage() {
             pharmaceutical regimens: redundancy, pathway diversity, and
             synergistic enhancement of effect.
           </BodyText>
-          <BodyText>
+          <BodyText className="mb-6">
             The question, then, is not <em>whether</em> to implement this
             protocol. For anyone serious about cellular longevity and immune
             resilience, the evidence makes the case compellingly. The
             question is <em>how</em> — and specifically, how to ensure
             you&apos;re receiving compounds of sufficient molecular integrity
             and bioavailability to produce measurable biological effects.
+          </BodyText>
+          <BodyText>
+            One accessible approach to integrating this diverse spectrum of functional fungi into a routine is through a comprehensive formulation like the <a href="https://withmush.com/products/daily%E2%84%A2-mushroom-gummies-complex?variant=47860857667742" target="_blank" rel="noopener" className="text-gray-900 font-medium underline decoration-1 underline-offset-3 hover:opacity-70 transition-opacity">Daily™ Mushroom Gummies Complex</a>. By offering a meticulously balanced blend of these key species, such supplements provide a reliable and consistent method to support sustained antioxidant defense and long-term vitality.
           </BodyText>
         </section>
 

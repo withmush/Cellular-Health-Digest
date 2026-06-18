@@ -1,3 +1,5 @@
+export const runtime = 'edge';
+
 import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
@@ -17,15 +19,21 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   title: "The Invisible 'Rust' Aging Your Body | Cellular Health Digest",
   description:
-    "Discover how oxidative stress acts as biological rust silently destroying your cells — and how nature's most potent 10-mushroom antioxidant protocol can fight back at the cellular level.",
+    "Combat oxidative stress and cellular aging with nature's potent 10-mushroom antioxidant protocol for optimal cellular health and longevity.",
   keywords:
     "oxidative stress, free radicals, anti-aging mushrooms, beta-glucans, lion's mane, reishi, chaga, turkey tail, cordyceps, maitake, immune support, ORAC antioxidants",
   openGraph: {
     title: "The Invisible 'Rust' Aging Your Body | Cellular Health Digest",
     description:
-      "How oxidative stress accelerates aging — and nature's most potent 10-mushroom antioxidant protocol to fight it.",
+      "Combat oxidative stress and cellular aging with nature's potent 10-mushroom antioxidant protocol for optimal cellular health and longevity.",
     type: "article",
     siteName: "Cellular Health Digest",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "The Invisible 'Rust' Aging Your Body | Cellular Health Digest",
+    description:
+      "Combat oxidative stress and cellular aging with nature's potent 10-mushroom antioxidant protocol for optimal cellular health and longevity.",
   },
 };
 
